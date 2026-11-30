@@ -2414,6 +2414,11 @@
    "date": "2026-11-30",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -2966,6 +2971,7 @@
   "farah-naaz": "2026-11-29",
   "pulkit-samrat": "2026-11-29",
   "shreya-ghoshal": "2026-11-29",
-  "aftab-shivdasani": "2026-11-30"
+  "aftab-shivdasani": "2026-11-30",
+  "sunil-chhetri": "2026-11-30"
  }
 }
