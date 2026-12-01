@@ -2434,6 +2434,11 @@
    "date": "2026-11-30",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -2990,6 +2995,7 @@
   "sunil-chhetri": "2026-11-30",
   "saina-nehwal": "2026-11-30",
   "nivetha-thomas": "2026-11-30",
-  "tanushree-dutta": "2026-11-30"
+  "tanushree-dutta": "2026-11-30",
+  "mulayam-singh-yadav": "2026-12-01"
  }
 }
