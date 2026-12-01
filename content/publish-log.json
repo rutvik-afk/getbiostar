@@ -2449,6 +2449,11 @@
    "date": "2026-12-01",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3008,6 +3013,7 @@
   "tanushree-dutta": "2026-11-30",
   "mulayam-singh-yadav": "2026-12-01",
   "riya-sen": "2026-12-01",
-  "babita-kapoor": "2026-12-01"
+  "babita-kapoor": "2026-12-01",
+  "raj-b-shetty": "2026-12-01"
  }
 }
