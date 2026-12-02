@@ -2474,6 +2474,11 @@
    "date": "2026-12-02",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3038,6 +3043,7 @@
   "jashodaben": "2026-12-01",
   "vishnu-vishal": "2026-12-02",
   "amit-kumar": "2026-12-02",
-  "rishi-kapoor": "2026-12-02"
+  "rishi-kapoor": "2026-12-02",
+  "sachin-pilgaonkar": "2026-12-02"
  }
 }
