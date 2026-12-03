@@ -2504,6 +2504,11 @@
    "date": "2026-12-03",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3074,6 +3079,7 @@
   "priya-bapat": "2026-12-03",
   "vijay-varma": "2026-12-03",
   "allu-sirish": "2026-12-03",
-  "kirti-kulhari": "2026-12-03"
+  "kirti-kulhari": "2026-12-03",
+  "osho-rajneesh": "2026-12-03"
  }
 }
