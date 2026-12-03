@@ -2484,6 +2484,11 @@
    "date": "2026-12-02",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3050,6 +3055,7 @@
   "amit-kumar": "2026-12-02",
   "rishi-kapoor": "2026-12-02",
   "sachin-pilgaonkar": "2026-12-02",
-  "arvind-kejriwal": "2026-12-02"
+  "arvind-kejriwal": "2026-12-02",
+  "priya-bapat": "2026-12-03"
  }
 }
