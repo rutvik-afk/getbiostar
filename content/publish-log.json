@@ -2529,6 +2529,11 @@
    "date": "2026-12-04",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3104,6 +3109,7 @@
   "sasha-banks": "2026-12-04",
   "rajnath-singh": "2026-12-04",
   "sarah-khan": "2026-12-04",
-  "drashti-dhami": "2026-12-04"
+  "drashti-dhami": "2026-12-04",
+  "gavin-casalegno": "2026-12-04"
  }
 }
