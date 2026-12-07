@@ -2594,6 +2594,11 @@
    "date": "2026-12-07",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3182,6 +3187,7 @@
   "aasif-sheikh": "2026-12-06",
   "rahul-khanna": "2026-12-06",
   "zhao-lusi": "2026-12-07",
-  "moushumi-chatterjee": "2026-12-07"
+  "moushumi-chatterjee": "2026-12-07",
+  "sanjay-dutt": "2026-12-07"
  }
 }
