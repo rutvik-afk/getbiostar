@@ -2624,6 +2624,11 @@
    "date": "2026-12-08",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3218,6 +3223,7 @@
   "gulzar": "2026-12-07",
   "gauri-khan": "2026-12-08",
   "pranav-mohanlal": "2026-12-08",
-  "sydney-sweeney": "2026-12-08"
+  "sydney-sweeney": "2026-12-08",
+  "ritu-varma": "2026-12-08"
  }
 }
