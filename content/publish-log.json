@@ -2634,6 +2634,11 @@
    "date": "2026-12-08",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3230,6 +3235,7 @@
   "pranav-mohanlal": "2026-12-08",
   "sydney-sweeney": "2026-12-08",
   "ritu-varma": "2026-12-08",
-  "lee-jung-jae": "2026-12-08"
+  "lee-jung-jae": "2026-12-08",
+  "varalaxmi-sarathkumar": "2026-12-09"
  }
 }
