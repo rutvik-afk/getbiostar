@@ -2659,6 +2659,11 @@
    "date": "2026-12-09",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3260,6 +3265,7 @@
   "farah-khan": "2026-12-09",
   "shweta-bachchan-nanda": "2026-12-09",
   "sophie-rain": "2026-12-09",
-  "hina-khan": "2026-12-09"
+  "hina-khan": "2026-12-09",
+  "khushbu-sundar": "2026-12-10"
  }
 }
