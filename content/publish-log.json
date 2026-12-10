@@ -2679,6 +2679,11 @@
    "date": "2026-12-10",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3284,6 +3289,7 @@
   "khushbu-sundar": "2026-12-10",
   "zayed-khan": "2026-12-10",
   "ritika-singh": "2026-12-10",
-  "shruti-haasan": "2026-12-10"
+  "shruti-haasan": "2026-12-10",
+  "nimrat-kaur": "2026-12-10"
  }
 }
