@@ -2694,6 +2694,11 @@
    "date": "2026-12-11",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3302,6 +3307,7 @@
   "shruti-haasan": "2026-12-10",
   "nimrat-kaur": "2026-12-10",
   "jacob-elordi": "2026-12-11",
-  "himmat-singh": "2026-12-11"
+  "himmat-singh": "2026-12-11",
+  "yvonne-strahovski": "2026-12-11"
  }
 }
