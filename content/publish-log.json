@@ -2714,6 +2714,11 @@
    "date": "2026-12-12",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3326,6 +3331,7 @@
   "yvonne-strahovski": "2026-12-11",
   "meenakshi-seshadri": "2026-12-11",
   "ellyse-perry": "2026-12-11",
-  "harmanpreet-kaur": "2026-12-12"
+  "harmanpreet-kaur": "2026-12-12",
+  "ranveer-singh": "2026-12-12"
  }
 }
