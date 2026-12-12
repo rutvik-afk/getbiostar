@@ -2724,6 +2724,11 @@
    "date": "2026-12-12",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3338,6 +3343,7 @@
   "ellyse-perry": "2026-12-11",
   "harmanpreet-kaur": "2026-12-12",
   "ranveer-singh": "2026-12-12",
-  "tina-ambani": "2026-12-12"
+  "tina-ambani": "2026-12-12",
+  "arnab-goswami": "2026-12-12"
  }
 }
