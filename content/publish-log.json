@@ -2749,6 +2749,11 @@
    "date": "2026-12-13",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3368,6 +3373,7 @@
   "pavitra-lokesh": "2026-12-12",
   "gaurav-tiwari": "2026-12-13",
   "sai-dharam-tej": "2026-12-13",
-  "varun-chakravarthy": "2026-12-13"
+  "varun-chakravarthy": "2026-12-13",
+  "sonu-sood": "2026-12-13"
  }
 }
