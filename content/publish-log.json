@@ -2739,6 +2739,11 @@
    "date": "2026-12-13",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3356,6 +3361,7 @@
   "tina-ambani": "2026-12-12",
   "arnab-goswami": "2026-12-12",
   "pavitra-lokesh": "2026-12-12",
-  "gaurav-tiwari": "2026-12-13"
+  "gaurav-tiwari": "2026-12-13",
+  "sai-dharam-tej": "2026-12-13"
  }
 }
