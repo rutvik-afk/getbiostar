@@ -2769,6 +2769,11 @@
    "date": "2026-12-14",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3392,6 +3397,7 @@
   "sonu-sood": "2026-12-13",
   "yogi-adityanath": "2026-12-13",
   "saif-ali-khan": "2026-12-14",
-  "zarina-wahab": "2026-12-14"
+  "zarina-wahab": "2026-12-14",
+  "mukul-dev": "2026-12-14"
  }
 }
