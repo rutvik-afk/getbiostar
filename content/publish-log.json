@@ -2789,6 +2789,11 @@
    "date": "2026-12-15",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3416,6 +3421,7 @@
   "mukul-dev": "2026-12-14",
   "meezaan-jafri": "2026-12-14",
   "nicki-minaj": "2026-12-14",
-  "shreya-dhanwanthary": "2026-12-15"
+  "shreya-dhanwanthary": "2026-12-15",
+  "kit-harington": "2026-12-15"
  }
 }
