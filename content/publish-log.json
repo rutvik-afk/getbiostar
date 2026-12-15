@@ -2799,6 +2799,11 @@
    "date": "2026-12-15",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3428,6 +3433,7 @@
   "nicki-minaj": "2026-12-14",
   "shreya-dhanwanthary": "2026-12-15",
   "kit-harington": "2026-12-15",
-  "suchitra-ramadurai": "2026-12-15"
+  "suchitra-ramadurai": "2026-12-15",
+  "pinarayi-vijayan": "2026-12-15"
  }
 }
