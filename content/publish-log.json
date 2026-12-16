@@ -2824,6 +2824,11 @@
    "date": "2026-12-16",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3458,6 +3463,7 @@
   "bhuvan-bam": "2026-12-15",
   "charmy-kaur": "2026-12-16",
   "farida-jalal": "2026-12-16",
-  "shashank-singh": "2026-12-16"
+  "shashank-singh": "2026-12-16",
+  "joju-george": "2026-12-16"
  }
 }
