@@ -2944,6 +2944,11 @@
    "date": "2026-12-21",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3602,6 +3607,7 @@
   "divya-khosla-kumar": "2026-12-20",
   "dimple-hayathi": "2026-12-20",
   "shaheer-sheikh": "2026-12-21",
-  "basil-joseph": "2026-12-21"
+  "basil-joseph": "2026-12-21",
+  "ayan-mukerji": "2026-12-21"
  }
 }
