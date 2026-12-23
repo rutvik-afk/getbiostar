@@ -3004,6 +3004,11 @@
    "date": "2026-12-23",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3674,6 +3679,7 @@
   "hardy-sandhu": "2026-12-23",
   "arjun-ashokan": "2026-12-23",
   "swasika": "2026-12-23",
-  "manyata-dutt": "2026-12-23"
+  "manyata-dutt": "2026-12-23",
+  "beth-mooney": "2026-12-23"
  }
 }
