@@ -2989,6 +2989,11 @@
    "date": "2026-12-23",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3656,6 +3661,7 @@
   "deborah-ann-woll": "2026-12-22",
   "vinayakan": "2026-12-22",
   "karishma-tanna": "2026-12-22",
-  "hardy-sandhu": "2026-12-23"
+  "hardy-sandhu": "2026-12-23",
+  "arjun-ashokan": "2026-12-23"
  }
 }
