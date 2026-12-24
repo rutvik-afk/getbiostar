@@ -3029,6 +3029,11 @@
    "date": "2026-12-24",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3704,6 +3709,7 @@
   "silambarasan": "2026-12-24",
   "sohail-khan": "2026-12-24",
   "lakshmi-manchu": "2026-12-24",
-  "sulakshana-pandit": "2026-12-24"
+  "sulakshana-pandit": "2026-12-24",
+  "gauhar-khan": "2026-12-24"
  }
 }
