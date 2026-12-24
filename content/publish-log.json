@@ -3014,6 +3014,11 @@
    "date": "2026-12-24",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3686,6 +3691,7 @@
   "swasika": "2026-12-23",
   "manyata-dutt": "2026-12-23",
   "beth-mooney": "2026-12-23",
-  "silambarasan": "2026-12-24"
+  "silambarasan": "2026-12-24",
+  "sohail-khan": "2026-12-24"
  }
 }
