@@ -3054,6 +3054,11 @@
    "date": "2026-12-25",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3734,6 +3739,7 @@
   "saba-azad": "2026-12-25",
   "dhruv-rathee": "2026-12-25",
   "nikhat-khan": "2026-12-25",
-  "xochitl-gomez": "2026-12-25"
+  "xochitl-gomez": "2026-12-25",
+  "siddharth-shukla": "2026-12-25"
  }
 }
