@@ -3064,6 +3064,11 @@
    "date": "2026-12-26",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3746,6 +3751,7 @@
   "nikhat-khan": "2026-12-25",
   "xochitl-gomez": "2026-12-25",
   "siddharth-shukla": "2026-12-25",
-  "navjot-singh-sidhu": "2026-12-26"
+  "navjot-singh-sidhu": "2026-12-26",
+  "tinnu-anand": "2026-12-26"
  }
 }
