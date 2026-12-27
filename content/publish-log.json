@@ -3084,6 +3084,11 @@
    "date": "2026-12-26",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3770,6 +3775,7 @@
   "tinnu-anand": "2026-12-26",
   "gong-yoo": "2026-12-26",
   "awkwafina": "2026-12-26",
-  "rahul-gandhi": "2026-12-26"
+  "rahul-gandhi": "2026-12-26",
+  "sunil-pal": "2026-12-27"
  }
 }
