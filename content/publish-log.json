@@ -3099,6 +3099,11 @@
    "date": "2026-12-27",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3788,6 +3793,7 @@
   "rahul-gandhi": "2026-12-26",
   "sunil-pal": "2026-12-27",
   "saba-qamar": "2026-12-27",
-  "ish-sodhi": "2026-12-27"
+  "ish-sodhi": "2026-12-27",
+  "danny-ramirez": "2026-12-27"
  }
 }
