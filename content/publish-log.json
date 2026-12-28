@@ -3109,6 +3109,11 @@
    "date": "2026-12-27",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3800,6 +3805,7 @@
   "saba-qamar": "2026-12-27",
   "ish-sodhi": "2026-12-27",
   "danny-ramirez": "2026-12-27",
-  "arulnithi-tamilarasu": "2026-12-27"
+  "arulnithi-tamilarasu": "2026-12-27",
+  "mackenzie-davis": "2026-12-28"
  }
 }
