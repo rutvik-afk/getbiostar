@@ -3194,6 +3194,11 @@
    "date": "2026-12-31",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3902,6 +3907,7 @@
   "shobana": "2026-12-30",
   "yu-menglong": "2026-12-30",
   "ahan-shetty": "2026-12-31",
-  "kiran-kumar": "2026-12-31"
+  "kiran-kumar": "2026-12-31",
+  "shilpa-shirodkar": "2026-12-31"
  }
 }
