@@ -3209,6 +3209,11 @@
    "date": "2026-12-31",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3920,6 +3925,7 @@
   "kiran-kumar": "2026-12-31",
   "shilpa-shirodkar": "2026-12-31",
   "ravi-bishnoi": "2026-12-31",
-  "aaditi-pohankar": "2026-12-31"
+  "aaditi-pohankar": "2026-12-31",
+  "natasa-stankovic": "2027-01-01"
  }
 }
