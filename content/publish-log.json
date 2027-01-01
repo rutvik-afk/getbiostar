@@ -3224,6 +3224,11 @@
    "date": "2027-01-01",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3938,6 +3943,7 @@
   "aaditi-pohankar": "2026-12-31",
   "natasa-stankovic": "2027-01-01",
   "hande-ercel": "2027-01-01",
-  "preity-mukhundhan": "2027-01-01"
+  "preity-mukhundhan": "2027-01-01",
+  "harshad-chopda": "2027-01-01"
  }
 }
