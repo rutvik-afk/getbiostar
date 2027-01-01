@@ -3229,6 +3229,11 @@
    "date": "2027-01-01",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3944,6 +3949,7 @@
   "natasa-stankovic": "2027-01-01",
   "hande-ercel": "2027-01-01",
   "preity-mukhundhan": "2027-01-01",
-  "harshad-chopda": "2027-01-01"
+  "harshad-chopda": "2027-01-01",
+  "jiiva": "2027-01-01"
  }
 }
