@@ -3219,6 +3219,11 @@
    "date": "2027-01-01",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3932,6 +3937,7 @@
   "ravi-bishnoi": "2026-12-31",
   "aaditi-pohankar": "2026-12-31",
   "natasa-stankovic": "2027-01-01",
-  "hande-ercel": "2027-01-01"
+  "hande-ercel": "2027-01-01",
+  "preity-mukhundhan": "2027-01-01"
  }
 }
