@@ -3234,6 +3234,11 @@
    "date": "2027-01-01",
    "kind": "daily",
    "n": 1
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "daily",
+   "n": 1
   }
  ],
  "published": {
@@ -3950,6 +3955,7 @@
   "hande-ercel": "2027-01-01",
   "preity-mukhundhan": "2027-01-01",
   "harshad-chopda": "2027-01-01",
-  "jiiva": "2027-01-01"
+  "jiiva": "2027-01-01",
+  "raqesh-vashisth": "2027-01-02"
  }
 }
